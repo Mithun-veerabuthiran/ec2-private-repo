@@ -39,6 +39,7 @@ pipeline {
                 url: $BUILD_URL
                 EOF
         ''' 
+      // fingerprint: true tells Jenkins to compute and store a unique hash (a “fingerprint”) for the archived file.
         archiveArtifacts artifacts: "deploy-info-${BUILD_NUMBER}.txt", fingerprint: true, followSymlinks: false
 
 
